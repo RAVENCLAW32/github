@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Doctor smiling in a modern clinic.",
+      "imageUrl": "https://images.unsplash.com/photo-1548101307-a757d5f06d27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkb2N0b3IlMjBzbWlsaW5nfGVufDB8fHx8MTc2NzI3MzI4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor smiling"
+    },
+    {
+      "id": "hero-2",
+      "description": "A friendly dentist with a patient.",
+      "imageUrl": "https://images.unsplash.com/photo-1642844771937-23accb161a3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkZW50aXN0JTIwcGF0aWVudHxlbnwwfHx8fDE3NjczMDU3NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dentist patient"
+    },
+    {
+      "id": "hero-3",
+      "description": "State of the art dental equipment.",
+      "imageUrl": "https://images.unsplash.com/photo-1758653500342-5476c8ec3da6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkZW50YWwlMjBlcXVpcG1lbnR8ZW58MHx8fHwxNzY3MzA1NzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental equipment"
+    },
+    {
+      "id": "about-doctor",
+      "description": "Portrait of the lead doctor.",
+      "imageUrl": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkb2N0b3IlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjcyMzMwNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor portrait"
+    },
+    {
+      "id": "service-implants",
+      "description": "Close up of a dental implant model.",
+      "imageUrl": "https://images.unsplash.com/photo-1525893277997-207c04d47d65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZW50YWwlMjBpbXBsYW50fGVufDB8fHx8MTc2NzI2MjMwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental implant"
+    },
+    {
+      "id": "service-orthodontics",
+      "description": "Model showing orthodontic braces.",
+      "imageUrl": "https://images.unsplash.com/photo-1663185551550-f8f56529ac5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvcnRob2RvbnRpY3MlMjBicmFjZXN8ZW58MHx8fHwxNzY3MzA1NzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "orthodontics braces"
+    },
+    {
+      "id": "service-whitening",
+      "description": "Person with bright white teeth smiling.",
+      "imageUrl": "https://images.unsplash.com/photo-1609840113564-ab4aba4956c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2hpdGUlMjB0ZWV0aHxlbnwwfHx8fDE3NjczMDU3NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white teeth"
+    },
+    {
+      "id": "service-root-canal",
+      "description": "Diagram showing a root canal procedure.",
+      "imageUrl": "https://images.unsplash.com/photo-1655807946138-811bb2340d34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZW50YWwlMjB4cmF5fGVufDB8fHx8MTc2NzMwNTc1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental xray"
+    },
+    {
+      "id": "service-checkup",
+      "description": "Dentist performing a checkup.",
+      "imageUrl": "https://images.unsplash.com/photo-1758205308172-fc864545dcf7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZW50YWwlMjBjaGVja3VwfGVufDB8fHx8MTc2NzMwNTc1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental checkup"
+    },
+    {
+      "id": "service-pediatric",
+      "description": "Child smiling at the dentist office.",
+      "imageUrl": "https://images.unsplash.com/photo-1615462696310-09736533dbb8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGlsZCUyMGRlbnRpc3R8ZW58MHx8fHwxNzY3MzA1NzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child dentist"
+    },
+    {
+      "id": "service-cosmetic",
+      "description": "Before and after cosmetic dentistry.",
+      "imageUrl": "https://images.unsplash.com/photo-1548382131-e0ebb1f0cdea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJmZWN0JTIwc21pbGV8ZW58MHx8fHwxNzY3MzA1NzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "perfect smile"
+    },
+    {
+      "id": "service-emergency",
+      "description": "Empty dental chair ready for an emergency.",
+      "imageUrl": "https://images.unsplash.com/photo-1704455306925-1401c3012117?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZW50YWwlMjBjaGFpcnxlbnwwfHx8fDE3NjcyOTc5MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental chair"
+    }
+  ]
 }
